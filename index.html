@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[中村佳春] - ポートフォリオ</title>
+    <style>
+        /*
+        ========================================
+        ベーススタイル
+        ========================================
+        */
+        :root {
+            --main-color: #007bff; /* メインカラー（青系） */
+            --text-color: #333;   /* テキストカラー */
+            --bg-color: #f4f7f6;  /* 背景色（わずかにグレー） */
+            --light-bg: #fff;     /* ライトな背景色（カード等） */
+            --border-color: #e0e0e0; /* ボーダー色 */
+            --font-main: 'Helvetica Neue', Arial, sans-serif;
+        }
+
+        body {
+            font-family: var(--font-main);
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        h1, h2, h3 {
+            margin-top: 0;
+            color: var(--text-color);
+        }
+
+        a {
+            color: var(--main-color);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        a:hover {
+            color: #0056b3;
+        }
+
+        /*
+        ========================================
+        ヘッダー/ナビゲーション
+        ========================================
+        */
+        .header {
+            background-color: var(--light-bg);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--main-color);
+        }
+
+        .nav-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+        }
+
+        .nav-item a {
+            padding: 10px 15px;
+            display: block;
+            font-weight: 500;
+            color: var(--text-color);
+        }
+
+        .nav-item a:hover {
+            color: var(--main-color);
+        }
+
+        /*
+        ========================================
+        セクション共通スタイル
+        ========================================
+        */
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 2.2rem;
+            font-weight: 700;
+            border-bottom: 3px solid var(--main-color);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        /*
+        ========================================
+        ヒーローセクション（自己紹介上部）
+        ========================================
+        */
+        .hero {
+            background-color: var(--light-bg);
+            text-align: center;
+            padding: 100px 20px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: var(--main-color);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        /*
+        ========================================
+        アバウトセクション（ガクチカ含む）
+        ========================================
+        */
+        .about-content {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .profile-text {
+            flex: 2;
+        }
+
+        .gaku-chika {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #e6f0ff; /* メインカラーの薄い背景 */
+            border-left: 5px solid var(--main-color);
+            border-radius: 4px;
+        }
+
+        .gaku-chika strong {
+            display: block;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+            color: var(--main-color);
+        }
+
+        /*
+        ========================================
+        スキルセクション
+        ========================================
+        */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-item {
+            background-color: var(--light-bg);
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s;
+        }
+
+        .skill-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .skill-item h3 {
+            color: var(--main-color);
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+
+        /*
+        ========================================
+        フッター
+        ========================================
+        */
+        .footer {
+            background-color: var(--text-color);
+            color: var(--light-bg);
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">[中村佳春]</div>
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#about">自己紹介</a></li>
+                    <li class="nav-item"><a href="#skills">スキル</a></li>
+                    <li class="nav-item"><a href="#portfolio">制作物</a></li>
+                    <li class="nav-item"><a href="#contact">連絡先</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>イノベーションを創出する[応用情報工学科]大学生</h1>
+            <p>Webデザイン、プログラミング、データ分析に情熱を注いでいます。</p>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">👤 自己紹介</h2>
+            <div class="about-content">
+                <div class="profile-text">
+                    <p>
+                        [中村佳春]です。現在、[日本大学・理工学部]で[応用情報]を専攻しています。
+                        好奇心旺盛で、新しい技術を学ぶことに常に意欲を持っています。
+                        このポートフォリオでは、大学での学習成果や、自主的な制作物、
+                        そして私の**「行動力と問題解決能力」**を示す経験を紹介します。
+                    </p>
+                    <div class="gaku-chika">
+                        <strong>学生時代に力を入れたこと（ガクチカ）</strong>
+                        <p>
+                            高校の情報部に入部し、プログラミングを始めましたが、当初はPythonでの開発に挫折し、スランプに陥りました。
+                            この課題に対し、高校の授業で学んだ**Excel VBAの経験を活かす**ことを決意しました。
+                            情報部でExcelによるテキストRPGの制作に取り組んだ結果、未完成ながらもゲームを完成させることに成功しました。
+                            このプロジェクトを通じ、**プログラミングの基礎と問題解決のノウハウを体得**しました。
+                            最終的に、この成功体験は自信となり、PythonやC言語といった他のプログラミング言語での活動へと繋げる大きな一歩となりました。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">🛠️ スキル</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <h3>プログラミング</h3>
+                    <p>Python (データ処理, Webスクレイピング), C言語, Excel VBA (マクロ開発), JavaScriptの基礎。</p>
+                </div>
+                <div class="skill-item">
+                    <h3>Webデザイン・開発</h3>
+                    <p>HTML5, CSS3 (モダンデザイン, レスポンシブ対応), 初歩的なReact/Vueの学習経験。</p>
+                </div>
+                <div class="skill-item">
+                    <h3>データ・ツール</h3>
+                    <p>Microsoft Excel/Access (データ分析, データベース), SQLの基礎、Git/GitHubによるバージョン管理。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">📂 制作物</h2>
+            <p style="text-align: center; color: #777;">
+                （このセクションに、実際に作成したプロジェクトの概要、使用技術、リンクを記載してください。）
+            </p>
+            </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">✉️ 連絡先</h2>
+            <p style="text-align: center;">
+                ご興味をお持ちいただけましたら、お気軽にご連絡ください。<br>
+                Email: <a href="mailto:your.email@example.com">your.email@example.com</a><br>
+                GitHub: <a href="[GitHubのURL]" target="_blank">[GitHubアカウント名]</a>
+            </p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 [あなたの名前]. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
