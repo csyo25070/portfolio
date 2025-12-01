@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>[中村佳春] - ポートフォリオ</title>
+    <title>中村佳春 - ポートフォリオ</title>
     <style>
         /*
         ========================================
@@ -11,21 +11,21 @@
         ========================================
         */
         :root {
-            --main-color: #007bff; /* メインカラー（青系） */
-            --text-color: #333;   /* テキストカラー */
-            --bg-color: #f4f7f6;  /* 背景色（わずかにグレー） */
-            --light-bg: #fff;     /* ライトな背景色（カード等） */
-            --border-color: #e0e0e0; /* ボーダー色 */
+            --main-color: #f0f0f0;   /* メインカラー（ライトグレー/文字色） */
+            --text-color: #4CAF50; /* テキストカラー（鮮やかな緑色） */
+            --bg-color: #1e1e1e;  /* 背景色（ダークグレー） */
+            --card-bg: #3a473a;   /* ★変更点：カード背景色（濃い緑系） */
+            --border-color: #444; /* ボーダー色 */
             --font-main: 'Helvetica Neue', Arial, sans-serif;
         }
 
         body {
             font-family: var(--font-main);
-            color: var(--text-color);
+            color: var(--main-color);
             background-color: var(--bg-color);
             margin: 0;
             padding: 0;
-            line-height: 1.6;
+            line-height: 1.7;
         }
 
         .container {
@@ -36,17 +36,17 @@
 
         h1, h2, h3 {
             margin-top: 0;
-            color: var(--text-color);
+            color: var(--main-color);
         }
 
         a {
-            color: var(--main-color);
+            color: var(--text-color);
             text-decoration: none;
             transition: color 0.3s;
         }
 
         a:hover {
-            color: #0056b3;
+            color: #66BB6A;
         }
 
         /*
@@ -55,8 +55,8 @@
         ========================================
         */
         .header {
-            background-color: var(--light-bg);
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            background-color: var(--bg-color); /* ヘッダーは背景色と同じにすることで一体感を出す */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
             position: sticky;
             top: 0;
             z-index: 1000;
@@ -72,7 +72,7 @@
         .logo {
             font-size: 1.5rem;
             font-weight: bold;
-            color: var(--main-color);
+            color: var(--text-color);
         }
 
         .nav-list {
@@ -86,11 +86,11 @@
             padding: 10px 15px;
             display: block;
             font-weight: 500;
-            color: var(--text-color);
+            color: var(--main-color);
         }
 
         .nav-item a:hover {
-            color: var(--main-color);
+            color: var(--text-color);
         }
 
         /*
@@ -107,7 +107,7 @@
             margin-bottom: 50px;
             font-size: 2.2rem;
             font-weight: 700;
-            border-bottom: 3px solid var(--main-color);
+            border-bottom: 3px solid var(--text-color);
             display: inline-block;
             padding-bottom: 5px;
         }
@@ -118,21 +118,21 @@
         ========================================
         */
         .hero {
-            background-color: var(--light-bg);
+            background-color: var(--bg-color);
             text-align: center;
-            padding: 100px 20px;
+            padding: 120px 20px;
             border-bottom: 1px solid var(--border-color);
         }
 
         .hero h1 {
             font-size: 3rem;
             margin-bottom: 10px;
-            color: var(--main-color);
+            color: var(--text-color);
         }
 
         .hero p {
             font-size: 1.2rem;
-            color: #555;
+            color: var(--main-color);
             margin-bottom: 30px;
         }
 
@@ -154,8 +154,8 @@
         .gaku-chika {
             margin-top: 30px;
             padding: 20px;
-            background-color: #e6f0ff; /* メインカラーの薄い背景 */
-            border-left: 5px solid var(--main-color);
+            background-color: #273e27; /* 背景より少し濃い緑がかった色 */
+            border-left: 5px solid var(--text-color);
             border-radius: 4px;
         }
 
@@ -163,7 +163,7 @@
             display: block;
             margin-bottom: 10px;
             font-size: 1.1rem;
-            color: var(--main-color);
+            color: var(--text-color);
         }
 
         /*
@@ -178,20 +178,20 @@
         }
 
         .skill-item {
-            background-color: var(--light-bg);
+            background-color: var(--card-bg); /* ★変更点：緑系の背景色を使用 */
             padding: 25px;
             border-radius: 8px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
             transition: transform 0.3s;
         }
 
         .skill-item:hover {
             transform: translateY(-5px);
-            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
         }
 
         .skill-item h3 {
-            color: var(--main-color);
+            color: var(--text-color);
             font-size: 1.3rem;
             margin-bottom: 15px;
         }
@@ -202,8 +202,8 @@
         ========================================
         */
         .footer {
-            background-color: var(--text-color);
-            color: var(--light-bg);
+            background-color: #111;
+            color: var(--main-color);
             text-align: center;
             padding: 20px 0;
             margin-top: 50px;
@@ -215,7 +215,7 @@
     <header class="header">
         <div class="container">
             <nav class="nav">
-                <div class="logo">[中村佳春]</div>
+                <div class="logo">中村佳春</div>
                 <ul class="nav-list">
                     <li class="nav-item"><a href="#about">自己紹介</a></li>
                     <li class="nav-item"><a href="#skills">スキル</a></li>
@@ -228,7 +228,7 @@
 
     <section class="hero">
         <div class="container">
-            <h1>イノベーションを創出する[応用情報工学科]大学生</h1>
+            <h1>イノベーションを創出する応用情報工学科大学生</h1>
             <p>Webデザイン、プログラミング、データ分析に情熱を注いでいます。</p>
         </div>
     </section>
@@ -239,7 +239,7 @@
             <div class="about-content">
                 <div class="profile-text">
                     <p>
-                        [中村佳春]です。現在、[日本大学・理工学部]で[応用情報]を専攻しています。
+                        中村佳春です。現在、日本大学・理工学部で応用情報を専攻しています。
                         好奇心旺盛で、新しい技術を学ぶことに常に意欲を持っています。
                         このポートフォリオでは、大学での学習成果や、自主的な制作物、
                         そして私の**「行動力と問題解決能力」**を示す経験を紹介します。
@@ -282,7 +282,7 @@
     <section id="portfolio" class="portfolio">
         <div class="container">
             <h2 class="section-title">📂 制作物</h2>
-            <p style="text-align: center; color: #777;">
+            <p style="text-align: center; color: #aaa;">
                 （このセクションに、実際に作成したプロジェクトの概要、使用技術、リンクを記載してください。）
             </p>
             </div>
@@ -301,7 +301,7 @@
 
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 [あなたの名前]. All Rights Reserved.</p>
+            <p>&copy; 2025 中村佳春. All Rights Reserved.</p>
         </div>
     </footer>
 
